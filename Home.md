@@ -1,2 +1,3 @@
-Welcome to the Battleship wiki!
+**# BATTLESHIP**
+
 Team Members: Luke Mackie (9522654)
