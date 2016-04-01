@@ -8,7 +8,7 @@ In **Battleship**, both players each place five ships of differing sizes onto a 
 
 ## Target Platform
 
-The target platform for this version of **Battleship **is the desktop Windows 7 OS.
+The target platform for this version of **Battleship** is the desktop Windows 7 OS.
 
 ## Visual Style
 
