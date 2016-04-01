@@ -8,7 +8,7 @@
 
 ## Gameplay
 
-In **Battleship**, both players each place five ships of differing sizes onto a 10x10 grid, and then take turns guessing where the other player has placed their ships ('firing' at them). Players mark down hits and misses and attempt to destroy all of the other players ships by hitting each of the occupied spaces.
+In **Battleship**, both players each place ships of differing sizes onto a 10x10 grid, and then take turns guessing where the other player has placed their ships ('firing' at them). Players mark down hits and misses and attempt to destroy all of the other players ships by hitting each of the occupied spaces.
 
 ## Target Platform
 
