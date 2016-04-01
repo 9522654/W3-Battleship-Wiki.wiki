@@ -1,4 +1,6 @@
-![Example game](https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/500px-Battleship_game_board.svg.png)## History
+![Example game](https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/500px-Battleship_game_board.svg.png)
+
+## History
 
 **Battleship** is a guessing game for two players, dating back to World War 1 (as a pencil and paper game). Published by various companies in the 1930's as a pad-and-pencil game, it was also released as a plastic board game by Milton Bradley in 1967.
 
