@@ -13,6 +13,6 @@
 
 ## Audio
 
-* Explosion sound for hits : http://soundbible.com/1986-Bomb-Exploding.html
-* Water splash sound for misses : http://soundbible.com/309-Wave-Crashing-At-Beach.html
-* Game Music : https://www.youtube.com/watch?v=d5FVNxdZkfA&feature=youtu.be
+* <a href="https://github.com/9522654/W3-Battleship-Wiki/blob/master/resources/explosion.wav">Explosion sound for a hit</a>
+* <a href="https://github.com/9522654/W3-Battleship-Wiki/blob/master/resources/splash.wav">Splash sound for a miss</a>
+* <a href="https://github.com/9522654/W3-Battleship-Wiki/blob/master/resources/theme.mp3">Background music</a>
